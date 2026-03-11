@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #ffffff;
+  --background: #ffffff; 
+  --foreground: #171717;
+}
+
+ /*color: var(--background);==>for background above input box
+  background: var(--foreground);==>page bg */
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+    /* --foreground: #ededed; */
+    --foreground:#F9F8F6;
+  }
+}
+
+/* .border{
+  border: 1px solid black;
+} */
+  html , body{
+  height: inherit;
+  /* overflow-y: hidden; */
+ }
+body {
+  color: var(--foreground);
+  background: var(--background);
+  color: var(--background);
+  background: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+main{
+  padding: 2.5%;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3) ;
+  border-radius: 10px
+}
+input{ 
+  box-shadow:  2px 4px 8px -2 rgba(0,0,0,0.3); 
+  border-radius: 20px
+}
+
+/* 🔥 Remove Next.js static indicator inside Shadow DOM */
+nextjs-portal,
+nextjs-portal *,
+nextjs-toast,
+nextjs-toast *,
+[nextjs-toast],
+[nextjs-toast] *,
+nextjs-static-indicator,
+nextjs-static-indicator *,
+.nextjs-static-indicator-toast-icon,
+.nextjs-static-indicator-toast-icon *,
+div.nextjs-static-indicator-toast-icon,
+div.nextjs-static-indicator-toast-icon * {
+  display: none !important;
+  opacity: 0 !important;
+  visibility: hidden !important;
+  pointer-events: none !important;
+}

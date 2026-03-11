@@ -1,0 +1,149 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2.5rem 0;
+}
+
+.searchRow {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.searchInput {
+  width: 100%;
+  max-width: 500px;
+  font-size: 1.15rem;
+  padding: 1rem 1.5rem;
+  border: none;
+  outline: none;
+  background: #fafafa;
+  border-radius: 40px 0 0 40px;
+  box-shadow: 0 2px 8px #0001;
+  color:black;
+}
+
+.searchBtn {
+  background: #fff;
+  border: none;
+  border-radius: 0 40px 40px 0;
+  padding: 0 1.5rem;
+  box-shadow: 0 2px 8px #0001;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(310px, 1fr));
+  gap: 2rem;
+}
+
+.card {
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 4px 24px 0 rgba(0,0,0,0.06);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  position: relative;
+  transition: box-shadow 0.2s;
+}
+
+.card:hover {
+  box-shadow: 0 8px 32px 0 rgba(0,0,0,0.14);
+}
+
+.imgWrap {
+  position: relative;
+}
+
+.cardImg {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 18px 18px 0 0;
+  display: block;
+}
+
+.heartBtn {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+  z-index: 3;
+  background: #fff;
+  border-radius: 50%;
+  padding: 8px;
+  border: none;
+  box-shadow: 0 2px 12px #0002;
+  cursor: pointer;
+}
+
+.badge {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  background: #fff;
+  color: #222;
+  font-size: 0.93rem;
+  padding: 4px 10px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px #0001;
+  font-weight: 500;
+  z-index: 3;
+}
+
+.cardBody {
+  padding: 1.1rem 1.3rem 1rem 1.3rem;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.cardTitle {
+  font-weight: 600;
+  font-size: 1.08rem;
+  margin-bottom: 3px;
+  color: #222;
+}
+
+.location {
+  font-size: 0.97rem;
+  color: #717171;
+  margin-bottom: 2px;
+}
+
+.desc {
+  font-size: 0.94rem;
+  color: #505050;
+  margin-bottom: 8px;
+}
+
+.cardFooter {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.price {
+  font-weight: 600;
+  color: #FF385C;
+  font-size: 1.05rem;
+}
+
+.nights {
+  color: #767676;
+  font-weight: 400;
+  font-size: 0.97rem;
+}
+
+.rating {
+  display: flex;
+  align-items: center;
+  font-size: 1.03rem;
+  color: #FF385C;
+  font-weight: 600;
+  gap: 2px;
+}
